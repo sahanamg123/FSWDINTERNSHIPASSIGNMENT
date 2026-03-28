@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Interactive Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        input {
+            display: block;
+            margin: 10px 0;
+            padding: 8px;
+        }
+
+        .error {
+            color: red;
+        }
+
+        .success {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="email" id="email" placeholder="Enter Email">
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+        function validateForm() {
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            let message = document.getElementById("message");
+
+            if (name === "" || email === "" || password === "") {
+                message.textContent = "All fields are required!";
+                message.className = "error";
+                return false;
+            }
+
+            if (password.length < 6) {
+                message.textContent = "Password must be at least 6 characters!";
+                message.className = "error";
+                return false;
+            }
+
+            message.textContent = "Form submitted successfully!";
+            message.className = "success";
+
+            return false; // prevent actual submission
+        }
+    </script>
+
+</body>
+
+</html>

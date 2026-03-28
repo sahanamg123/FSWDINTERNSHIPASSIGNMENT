@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+</head>
+<body>
+    <h1>Priyamvadha K G</h1>
+    <img src="https://picsum.photos/200" alt="Girl">
+    <p>I am learning HTML with suprmentr and I hope to become a very good frontend developer.</p>
+    <p>My dream company is Apple and I wish to work there some day.</p>
+
+    <h2>My Skills</h2>
+    <p> 1. Html <br>
+        2. Python <br>
+        3. Java <br>
+        4. Git <br>
+        5. SQL 
+    </p>
+    <br>
+    <a href="https://www.linkedin.com/feed/">Lets Connect on LinkedIn</a>
+</body>
+</html>
